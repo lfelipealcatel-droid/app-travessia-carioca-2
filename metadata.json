@@ -1,0 +1,5 @@
+{
+  "name": "Travessia Carioca",
+  "description": "Ecossistema de transporte e recompensas para passageiros das barcas do Rio de Janeiro.",
+  "requestFramePermissions": ["camera"]
+}
